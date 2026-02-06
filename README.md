@@ -2,7 +2,7 @@
 
 My personal portfolio website showcasing my projects, skills, and experience as a web developer.
 
-## 🔗 [Live Demo] (https://dev-abhishekrana.github.io/portfolio)
+## [Live Demo](https://dev-abhishekrana.github.io/portfolio)
 
 ## 📌 About the Project
 
